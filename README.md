@@ -1,4 +1,4 @@
-# TicketLine — Prototype 2
+# TicketLine — Final Build
 
 TicketLine helps support staff submit, prioritize, start, and complete support tickets. Critical tickets come before high, medium, and low tickets; equal-severity tickets retain submission order. The added feature tracks processing durations and estimates how long pending tickets will wait before processing starts.
 
@@ -107,19 +107,19 @@ For the completed prototype, editing pending ticket descriptions and durable com
 
 A small immutable ticket-display snapshot returned by HelpDeskModel would make future display features cheaper. Currently the controller constructs positional string rows. Named fields for ID, status, severity, and estimated wait would reduce mistakes when adding another displayed value and would avoid exposing mutable Ticket objects. The view could still render the supplied snapshot without owning or updating application state. This is a future improvement, not an implemented class.
 
-## Next Steps
+## Final Build Status
 
-### Remaining work for the final build, in order
+The final build retains the working MVP and Deliverable 4 timing feature. No application code changed between Deliverables 4 and 5. The existing verification results remain 89 passing JUnit tests and 45 passing standalone model checks.
 
-1. **Vivaan:** Review the completed core model tests and address any newly discovered lifecycle or persistence issues.
-2. **Ari and Taiyo:** Review the passing controller integration tests and confirm the workflow in the team’s Eclipse environments.
-3. **Samuel and Taiyo:** Verify menu wording, current-state displays, retry behavior, and timing formatting on the integrated source.
-4. **All members:** Rehearse the timed demo, produce one clean final source/test/README submission, start discussing slide preparation/creation.
+### Implemented stretch goals and limitations
 
+Resolution-time tracking and estimated waits are implemented. Severity priority is part of the revised MVP, with FIFO ordering among tickets of equal severity.
 
-### Stretch goals committed versus dropped
+Editing pending ticket descriptions, multi-staff scheduling, and persistent timing history remain outside the final build. Timing statistics reset on restart, and unfinished tickets are saved through menu option 5.
 
-We have committed to resolution-time tracking and estimated waits, and made the severity priority a part of the revised MVP. Editing pending ticket descriptions is deferred potentially for Deliverable5. Multi-staff scheduling and persistent timing history are not planned for this build.
+### Final presentation preparation
+
+The remaining preparation includes rehearsing the live demo, having each member upload their individual reflection to the writeups folder, and submitting the slide deck to Canvas with the public repository link on the title slide.
 
 ### Three-minute demo plan
 
@@ -155,4 +155,4 @@ We have committed to resolution-time tracking and estimated waits, and made the 
 
 ### GenAI note
 
-The team used GenAI, such as ChatGPT & Claude, tools as assistance, not as a substitute for understanding or reviewing the program. ChatGPT was used for debugging guidance, integration discussions in eclipse suggestions for JUnit tests, and save/load code for saving tickets, validation/persistence fixes and timing calculation guidance. Additionally it was helpful when integration efforts weren't work from Deliverable 2 to 3 and Deliverable 3 to 4. Each member’s individual AI use is documented in their separate AI note assignment on Canvas.
+The team used GenAI, such as ChatGPT & Claude, tools as assistance, not as a substitute for understanding or reviewing the program. ChatGPT was used for debugging guidance, integration discussions in eclipse suggestions for JUnit tests, and save/load code for saving tickets, validation/persistence fixes and timing calculation guidance. Additionally it was helpful when integration efforts weren't work from Deliverable 2 to 3 and Deliverable 3 to 4. Since Deliverable 4, we used ChatGPT to help organize and design the final presentation conceptually, and explain the application's existing behavior. No application code changed during this final preparation. Each member’s individual AI use is documented in their separate AI note assignment on Canvas.
